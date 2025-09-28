@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrix Algo.AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+    }
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 10px #00f0ff;
+    }
+    .cta {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #00f0ff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 20px #00f0ff;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px 20px;
+      background: #121212;
+    }
+    .feature-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 12px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 0 10px #00f0ff;
+      width: 30%;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0a0a0a;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Matrix Algo.AI</h1>
+    <p>Trade Smarter. Trade Matrix.</p>
+    <button class="cta">Explore Dashboard</button>
+  </div>
+
+  <div class="features">
+    <div class="feature-card">
+      <h2>Real-Time Signals</h2>
+      <p>Precision alerts for serious traders</p>
+    </div>
+    <div class="feature-card">
+      <h2>Modular UI</h2>
+      <p>Customizable panels with neon-glass style</p>
+    </div>
+    <div class="feature-card">
+      <h2>Telegram Outreach</h2>
+      <p>Connect with Matrix via Telegram</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Matrix Algo.AI | Built for traders, by traders
+  </footer>
+</body>
+</html>
